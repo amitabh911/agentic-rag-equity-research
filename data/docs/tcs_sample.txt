@@ -1,0 +1,20 @@
+TCS Annual Report FY2024 - Excerpt (PLACEHOLDER TEST DATA)
+
+Business Overview:
+Tata Consultancy Services (TCS) is a global IT services, consulting, and business
+solutions organization. The company reported total revenue of approximately
+Rs. 240,893 crore for the fiscal year, a growth of 6.8% year-on-year.
+
+Key Risk Factors:
+1. Currency fluctuation risk due to significant revenue from international markets,
+   particularly the US and Europe.
+2. Attrition risk in the IT talent pool, with industry-wide competition for skilled engineers.
+3. Client concentration risk - the BFSI (Banking, Financial Services, Insurance) vertical
+   remains the largest revenue contributor.
+4. Geopolitical risks affecting cross-border technology delivery.
+
+Strategic Priorities:
+The company has emphasized investment in Generative AI capabilities, cloud migration
+services, and strengthening its partnership ecosystem with hyperscalers such as AWS,
+Microsoft Azure, and Google Cloud. TCS aims to deepen its presence in the BFSI, retail,
+and manufacturing sectors while expanding its consulting-led, cognitive-powered portfolio.
